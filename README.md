@@ -1,16 +1,91 @@
-## Hi there 👋
+# 👋 Bem-vindo ao meu perfil!
 
-<!--
-**csmendesdev/csmendesdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Olá! Me chamo Carlos  👨‍💻
 
-Here are some ideas to get you started:
+Sou estudante de programação tenho 21 anos e estou construindo minha jornada na área de tecnologia, com foco principalmente em **Python**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente estou desenvolvendo minha lógica de programação e aprendendo a trabalhar com dados, manipulação de informações, buscando transformar cada projeto em uma oportunidade de aprender algo novo.
+
+Meu objetivo é transformar o conhecimento que estou adquirindo em projetos cada vez mais completos. 🚀
+
+---
+
+## 🧑‍💻 Sobre mim
+
+- 🎓 Ensino Médio concluído em 2025
+- 💻 Estudando programação e lógica
+- 📊 Aprendendo a trabalhar com dados usando Python
+- 🎯 Interessado em dados e automação
+- 📄 Trabalhando com arquivos CSV
+- 📓 Utilizando Jupyter Notebook nos estudos
+- 🎯 Buscando evoluir constantemente como programador
+
+---
+
+## 🛠️ Tecnologias e ferramentas
+
+### 💻 Linguagem
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" />
+</p>
+
+### 🔧 Ferramentas
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,github,jupyter" alt="VS Code, GitHub e Jupyter" />
+</p>
+
+---
+
+## 📚 O que estou estudando
+
+```text
+Python
+ ├── Lógica de programação
+ ├── Condicionais
+ ├── Manipulação de dados
+ ├── Arquivos CSV
+ └── Estruturas de dados
+```
+📓 **Jupyter Notebook**
+
+Utilizando notebooks `.ipynb` para praticar Python, testar códigos e trabalhar com dados de forma mais visual e organizada.
+
+---
+
+## 🚀 Projetos
+
+📌 Projetos serão adicionados conforme evoluir.
+
+Cada projeto representa uma etapa da minha evolução e uma oportunidade de colocar em prática aquilo que estou aprendendo.
+
+**Em breve, novos projetos por aqui.** 👀
+
+---
+
+## 📈 Minha jornada
+
+```text
+📚 Aprendizado
+     ↓
+🧠 Lógica de programação
+     ↓
+🐍 Python
+     ↓
+📊 Dados e arquivos CSV
+     ↓
+🚀 Projetos
+```
+
+---
+
+## 📫 Onde me encontrar
+
+💻 **GitHub:** [@csmendesdev](https://github.com/csmendesdev)
+
+---
+
+⭐ Obrigado por visitar meu perfil!
+
+Ainda estou no começo da minha jornada, mas cada passo conta 🚀

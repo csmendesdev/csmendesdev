@@ -1,10 +1,10 @@
 # 👋 Bem-vindo ao meu perfil!
 
-### Olá! Me chamo Carlos  👨‍💻
+### Olá! Me chamo Carlos 👨‍💻
 
-Sou estudante de programação tenho 21 anos e estou construindo minha jornada na área de tecnologia, com foco principalmente em **Python**.
+Sou estudante de programação, tenho 21 anos e estou construindo minha jornada na área de tecnologia, com foco principalmente em **Python**.
 
-Atualmente estou desenvolvendo minha lógica de programação e aprendendo a trabalhar com dados, manipulação de informações, buscando transformar cada projeto em uma oportunidade de aprender algo novo.
+Atualmente, estou desenvolvendo minha lógica de programação e aprendendo a trabalhar com dados e manipulação de informações. Busco transformar cada projeto em uma oportunidade de aprender algo novo.
 
 Meu objetivo é transformar o conhecimento que estou adquirindo em projetos cada vez mais completos. 🚀
 
@@ -17,7 +17,7 @@ Meu objetivo é transformar o conhecimento que estou adquirindo em projetos cada
 - 🎯 Interessado em dados e automação
 - 📄 Trabalhando com arquivos CSV
 - 📓 Utilizando Jupyter Notebook nos estudos
-- 🎯 Buscando evoluir constantemente como programador
+- 🌱 Buscando evoluir constantemente como programador
 
 ---
 
@@ -32,7 +32,7 @@ Meu objetivo é transformar o conhecimento que estou adquirindo em projetos cada
 ### 🔧 Ferramentas
 
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,github,obsidian," alt="VS Code, GitHub,Obsidian" />
+  <img src="https://skillicons.dev/icons?i=vscode,github,git,obsidian" alt="VS Code, GitHub, Git e Obsidian" />
 </p>
 
 ---
@@ -41,34 +41,47 @@ Meu objetivo é transformar o conhecimento que estou adquirindo em projetos cada
 
 ```text
 Python
- ├── Lógica de programação
- ├── Condicionais
- ├── Manipulação de dados
- ├── Arquivos CSV
- └── Estruturas de dados
+├── Lógica de programação
+├── Condicionais
+├── Manipulação de dados
+├── Arquivos CSV
+└── Estruturas de dados
 ```
+
 📓 **Jupyter Notebook**
 
-Utilizando notebooks `.ipynb` para praticar Python, testar códigos e trabalhar com dados de forma mais visual e organizada.
+Utilizo notebooks `.ipynb` para praticar Python, testar códigos e trabalhar com dados de forma mais visual e organizada.
+
+---
+
+## 🎯 Objetivos atuais
+
+- Fortalecer minha lógica de programação
+- Aprofundar meus conhecimentos em Python e estruturas de dados
+- Praticar a análise e organização de dados
+- Desenvolver projetos utilizando arquivos CSV
+- Aprender Git e controle de versões
+- Estudar SQL e bancos de dados
 
 ---
 
 ## 🚀 Projetos
 
-📌 Projetos serão adicionados conforme evoluir.
+📌 Projetos serão adicionados conforme eu evoluir.
 
-Cada projeto representa uma etapa da minha evolução e uma oportunidade de colocar em prática aquilo que estou aprendendo.
+Cada projeto representará uma etapa da minha evolução e uma oportunidade de colocar em prática aquilo que estou aprendendo.
 
-**Em breve, novos projetos por aqui.** 👀
+**Em breve, novos projetos por aqui!** 👀
 
 ---
 
 ## 📫 Onde me encontrar
 
-💻 **GitHub:** [@csmendesdev](https://github.com/csmendesdev) </p>
-💻 **Instagran** [@omendesk](https://www.instagram.com/omendesk?utm_source=qr&avpt=Z3I3NXZmZHMycTB5)
+- 💻 **GitHub:** [@csmendesdev](https://github.com/csmendesdev)
+- 📸 **Instagram:** [@omendesk](https://www.instagram.com/omendesk)
 
 ---
+
 ⭐ Obrigado por visitar meu perfil!
 
-Ainda estou no começo da minha jornada, mas cada passo conta 🚀
+Ainda estou no começo da minha jornada, mas cada passo conta. 🚀

@@ -12,7 +12,6 @@ Meu objetivo é transformar o conhecimento que estou adquirindo em projetos cada
 
 ## 🧑‍💻 Sobre mim
 
-- 🎓 Ensino Médio concluído em 2025
 - 💻 Estudando programação e lógica
 - 📊 Aprendendo a trabalhar com dados usando Python
 - 🎯 Interessado em dados e automação

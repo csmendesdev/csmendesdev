@@ -32,32 +32,14 @@ Meu objetivo é transformar o conhecimento que estou adquirindo em projetos cada
 ### 🔧 Ferramentas
 
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,github,git,obsidian" alt="VS Code, GitHub, Git e Obsidian" />
+  <img src="https://skillicons.dev/icons?i=vscode,github,obsidian" alt="VS Code, GitHub,Obsidian" />
 </p>
 
 ---
-
-## 📚 O que estou estudando
-
-```text
-Python
-├── Lógica de programação
-├── Condicionais
-├── Manipulação de dados
-├── Arquivos CSV
-└── Estruturas de dados
-```
-
-📓 **Jupyter Notebook**
-
-Utilizo notebooks `.ipynb` para praticar Python, testar códigos e trabalhar com dados de forma mais visual e organizada.
-
----
-
 ## 🎯 Objetivos atuais
 
 - Fortalecer minha lógica de programação
-- Aprofundar meus conhecimentos em Python e estruturas de dados
+- Aprofundar meus conhecimentos em estruturas de dados
 - Praticar a análise e organização de dados
 - Desenvolver projetos utilizando arquivos CSV
 - Aprender Git e controle de versões
@@ -71,7 +53,7 @@ Utilizo notebooks `.ipynb` para praticar Python, testar códigos e trabalhar com
 
 Cada projeto representará uma etapa da minha evolução e uma oportunidade de colocar em prática aquilo que estou aprendendo.
 
-**Em breve, novos projetos por aqui!** 👀
+**Em breve, novos projetos por aqui!**
 
 ---
 
@@ -83,5 +65,3 @@ Cada projeto representará uma etapa da minha evolução e uma oportunidade de c
 ---
 
 ⭐ Obrigado por visitar meu perfil!
-
-Ainda estou no começo da minha jornada, mas cada passo conta. 🚀

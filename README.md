@@ -63,22 +63,6 @@ Cada projeto representa uma etapa da minha evolução e uma oportunidade de colo
 
 ---
 
-## 📈 Minha jornada
-
-```text
-📚 Aprendizado
-     ↓
-🧠 Lógica de programação
-     ↓
-🐍 Python
-     ↓
-📊 Dados e arquivos CSV
-     ↓
-🚀 Projetos
-```
-
----
-
 ## 📫 Onde me encontrar
 
 💻 **GitHub:** [@csmendesdev](https://github.com/csmendesdev) </p>

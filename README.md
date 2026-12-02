@@ -32,7 +32,7 @@ Meu objetivo é transformar o conhecimento que estou adquirindo em projetos cada
 ### 🔧 Ferramentas
 
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,github,jupyter" alt="VS Code, GitHub e Jupyter" />
+  <img src="https://skillicons.dev/icons?i=vscode,github,obsidian," alt="VS Code, GitHub,Obsidian" />
 </p>
 
 ---

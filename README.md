@@ -14,8 +14,6 @@ Meu objetivo é transformar o conhecimento que estou adquirindo em projetos cada
 
 - 💻 Estudando programação e lógica
 - 📊 Aprendendo a trabalhar com dados usando Python
-- 🎯 Interessado em dados e automação
-- 📄 Trabalhando com arquivos CSV
 - 📓 Utilizando Jupyter Notebook nos estudos
 - 🌱 Buscando evoluir constantemente como programador
 

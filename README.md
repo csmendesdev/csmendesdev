@@ -81,7 +81,7 @@ Cada projeto representa uma etapa da minha evolução e uma oportunidade de colo
 
 ## 📫 Onde me encontrar
 
-💻 **GitHub:** [@csmendesdev](https://github.com/csmendesdev)
+💻 **GitHub:** [@csmendesdev](https://github.com/csmendesdev) </p>
 💻 **Instagran** [@omendesk](https://www.instagram.com/omendesk?utm_source=qr&avpt=Z3I3NXZmZHMycTB5)
 
 ---

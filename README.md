@@ -38,11 +38,7 @@ Meu objetivo é transformar o conhecimento que estou adquirindo em projetos cada
 
 - Fortalecer minha lógica de programação
 - Aprofundar meus conhecimentos em estruturas de dados
-- Praticar a análise e organização de dados
 - Desenvolver projetos utilizando arquivos CSV
-- Aprender Git e controle de versões
-- Estudar SQL e bancos de dados
-
 ---
 
 ## 🚀 Projetos
